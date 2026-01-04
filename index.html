@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ဆုံဆည်းမြိုင် ကုမ္ပဏီ - Son See Myaing Co., Ltd</title>
+    <style>
+        :root {
+            --karen-red: #ee2c2c;
+            --karen-blue: #002395;
+            --karen-white: #ffffff;
+            --gold: #ffd700;
+            --text-gray: #555;
+        }
+
+        body {
+            font-family: 'Pyidaungsu', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Header Design */
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 2000;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .flag-line { height: 6px; display: flex; }
+        .flag-red { flex: 1; background: var(--karen-red); }
+        .flag-white { flex: 1; background: var(--karen-white); }
+        .flag-blue { flex: 1; background: var(--karen-blue); }
+
+        nav {
+            padding: 10px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            background: linear-gradient(to right, var(--karen-red), var(--karen-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav ul { display: flex; list-style: none; margin: 0; }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            padding: 0 15px;
+            font-weight: bold;
+        }
+
+        /* Hero & Vision Section */
+        .hero {
+            margin-top: 60px;
+            background: linear-gradient(rgba(0,35,149,0.8), rgba(0,35,149,0.9)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070');
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+
+        .vision-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-top: -80px;
+            border-top: 10px solid var(--karen-red);
+            text-align: center;
+        }
+
+        /* Knowledge & Work Sections */
+        .section-title { color: var(--karen-blue); text-align: center; margin-bottom: 40px; font-size: 2rem; }
+        
+        .work-box {
+            background: white;
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 8px solid var(--karen-blue);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .work-box h3 { color: var(--karen-red); margin-top: 0; display: flex; align-items: center; }
+        .work-box .knowledge {
+            background: #fff9e6;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            border: 1px dashed #ffd700;
+            margin-top: 15px;
+        }
+
+        /* Contact Form */
+        .contact-section { background: #001242; color: white; padding: 60px 20px; }
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 1100px; margin: auto; }
+        
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        form button {
+            background: var(--karen-red);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer { background: #111; color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="flag-line">
+            <div class="flag-red"></div>
+            <div class="flag-white"></div>
+            <div class="flag-blue"></div>
+        </div>
+        <nav>
+            <div class="logo-text">ဆုံဆည်းမြိုင် (SSM)</div>
+            <ul>
+                <li><a href="#vision">မူဝါဒ</a></li>
+                <li><a href="#works">လုပ်ငန်းများ</a></li>
+                <li><a href="#contact">ဆက်သွယ်ရန်</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>SON SEE MYAING CO., LTD.</h1>
+        <p>မြဝတီမြို့၊ မဲကနယ်ကွက်သစ် အခြေစိုက် DKBA ဂုဏ်ဆောင်လုပ်ငန်းစု</p>
+    </section>
+
+    <div class="container">
+        <section id="vision" class="vision-card">
+            <h2>ရည်မှန်းချက်နှင့် NCA မူဝါဒ</h2>
+            <p>
+                နိုင်ငံတော်၏ <b>NCA (တစ်နိုင်ငံလုံး ပစ်ခတ်တိုက်ခိုက်မှု ရပ်စဲရေး သဘောတူစာချုပ်)</b> လမ်းစဉ်အတိုင်း လျှောက်လှမ်းပြီး ငြိမ်းချမ်းရေး၏ အသီးအပွင့်များကို စီးပွားရေးအင်အားဖြင့် ဖော်ဆောင်ရန်။ ဒေသခံပြည်သူများ၏ လူမှုစီးပွားဘဝ ဖွံ့ဖြိုးတိုးတက်စေရန်နှင့် အလုပ်အကိုင် အခွင့်အလမ်းများစွာ ဖန်တီးပေးရန် ရည်မှန်းထားပါသည်။
+            </p>
+        </section>
+
+        <section id="works" style="margin-top: 50px;">
+            <h2 class="section-title">လုပ်ငန်းကဏ္ဍများနှင့် လေ့လာဖွယ်ရာများ</h2>
+
+            <div class="work-box">
+                <h3>🏗️ တင်ဒါလုပ်ငန်း (Tendering)</h3>
+                <p>အစိုးရနှင့် ပုဂ္ဂလိက စီမံကိန်းများကို တရားဝင် တင်ဒါစနစ်ဖြင့် အောင်မြင်စွာ ဆောင်ရွက်လျက်ရှိသည်။</p>
+                <div class="knowledge">
+                    <b>💡 သိမှတ်ဖွယ်ရာ:</b> တင်ဒါဆိုသည်မှာ လုပ်ငန်းတစ်ခုကို အကောင်းဆုံး အရည်အသွေးနှင့် အသင့်တော်ဆုံးဈေးနှုန်းဖြင့် လုပ်ကိုင်နိုင်ရန် ပြိုင်ဆိုင်မှုစနစ်ဖြစ်သည်။ တင်ဒါအောင်မြင်ရန်အတွက် လုပ်ငန်းအတွေ့အကြုံ (Experience) နှင့် ဘဏ္ဍာရေးခိုင်မာမှု (Financial Soundness) သည် အဓိကကျပါသည်။
+                </div>
+            </div>
+
+            <div class="work-box">
+                <h3>🏢 ဆောက်လုပ်ရေး (Construction)</h3>
+                <p>ကရင်ပြည်နယ်အတွင်း လမ်းတံတားနှင့် အခြေခံအဆောက်အအုံများ တည်ဆောက်ခြင်း။</p>
+                <div class="knowledge">
+                    <b>💡 သိမှတ်ဖွယ်ရာ:</b> ခေတ်မီဆောက်လုပ်ရေးတွင် <b>Green Building</b> စနစ်သည် အရေးပါလာသည်။ သဘာဝပတ်ဝန်းကျင်ကို ထိခိုက်မှုနည်းစေရန်နှင့် စွမ်းအင်ချွေတာနိုင်သော ပစ္စည်းများကို အသုံးပြုခြင်းသည် ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှု (Sustainability) အတွက် အထောက်အကူပြုသည်။
+                </div>
+            </div>
+
+            <div class="work-box">
+                <h3>💎 ကျောက်စိမ်းနှင့် ရွှေလုပ်ငန်း (Mining)</h3>
+                <p>သယံဇာတ တူးဖော်ထုတ်လုပ်ရေး လုပ်ငန်းများကို စနစ်တကျ လုပ်ကိုင်ခြင်း။</p>
+                <div class="knowledge">
+                    <b>💡 သိမှတ်ဖွယ်ရာ:</b> မြန်မာ့ကျောက်စိမ်း (Jadeite) သည် ကမ္ဘာ့အကောင်းဆုံး အရည်အသွေးအဆင့်ရှိသည်။ သယံဇာတတူးဖော်ရာတွင် ပတ်ဝန်းကျင်ထိန်းသိမ်းရေး (EIA/SIA) လုပ်ငန်းစဉ်များကို လိုက်နာခြင်းဖြင့် နောင်လာနောက်သားများအတွက် သဘာဝအရင်းအမြစ်များကို ထိန်းသိမ်းရာရောက်ပါသည်။
+                </div>
+            </div>
+
+            <div class="work-box">
+                <h3>🚛 Logistics လုပ်ငန်း</h3>
+                <p>ကုန်စည်စီးဆင်းမှု မြန်ဆန်စေရန်နှင့် ထောက်ပံ့ပို့ဆောင်ရေး ကွင်းဆက်များကို စီမံခန့်ခွဲခြင်း။</p>
+                <div class="knowledge">
+                    <b>💡 သိမှတ်ဖွယ်ရာ:</b> Logistics ဆိုသည်မှာ ပစ္စည်းများကို ထုတ်လုပ်ရာနေရာမှ အသုံးပြုမည့်သူဆီသို့ အချိန်တိုအတွင်း၊ ကုန်ကျစရိတ်သက်သာစွာဖြင့် ရောက်ရှိအောင် စီမံခြင်းဖြစ်သည်။ ယခုအခါ <b>Supply Chain Management</b> တွင် Digital Tracking စနစ်များကို အသုံးပြုပြီး ကုန်စည်များကို စောင့်ကြည့်လာနိုင်ပြီဖြစ်သည်။
+                </div>
+            </div>
+
+            <div class="work-box">
+                <h3>🚌 ယာဉ်လိုင်းလုပ်ငန်း (Transportation)</h3>
+                <p>မြဝတီ - ရန်ကုန် လမ်းကြောင်းတစ်လျှောက် ခရီးသည်ပို့ဆောင်ရေး။</p>
+                <div class="knowledge">
+                    <b>💡 သိမှတ်ဖွယ်ရာ:</b> ခရီးသည်ပို့ဆောင်ရေးတွင် <b>Safety First (ဘေးကင်းရေး)</b> သည် နံပါတ် (၁) ဖြစ်သည်။ ယာဉ်မောင်းများ၏ ကျွမ်းကျင်မှုနှင့် ယာဉ်များကို ပုံမှန်စစ်ဆေးခြင်း (Maintenance) သည် ခရီးစဉ်များကို အောင်မြင်စေသော သော့ချက်ဖြစ်သည်။
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div>
+                <h2>ဆက်သွယ်ရန်</h2>
+                <p><b>ရုံးချုပ်:</b> မဲကနယ်ကွက်သစ်၊ မြဝတီမြို့၊ ကရင်ပြည်နယ်။</p>
+                <p><b>အဖွဲ့အစည်း:</b> DKBA (ဒီကေဘီအေ) တပ်ဖွဲ့ပိုင် ကုမ္ပဏီစု</p>
+                <p><b>မူဝါဒ:</b> NCA နှင့် ဒေသဖွံ့ဖြိုးရေး လမ်းစဉ်</p>
+                <p style="margin-top: 20px;">မည်သည့်လုပ်ငန်းဆိုင်ရာ မေးမြန်းမှုများကိုမဆို ကျွန်ုပ်တို့ထံသို့ တိုက်ရိုက်ပေးပို့နိုင်ပါသည်။</p>
+            </div>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="သင့်နာမည်" required>
+                <input type="email" id="email" placeholder="အီးမေးလ်" required>
+                <textarea id="message" rows="5" placeholder="မက်ဆေ့ချ် ရေးရန်" required></textarea>
+                <button type="submit">ပေးပို့ရန်</button>
+                <p id="reply" style="margin-top: 10px; color: #ffd700; display: none;">ပေးပို့မှု အောင်မြင်ပါသည်။ မကြာမီ ပြန်လည်ဆက်သွယ်ပါမည်။</p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Son See Myaing Co., Ltd. | Built with HTML, CSS, & JS</p>
+    </footer>
+
+    <script>
+        // JavaScript for Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const reply = document.getElementById('reply');
+            reply.style.display = 'block';
+            this.reset();
+            setTimeout(() => { reply.style.display = 'none'; }, 4000);
+        });
+    </script>
+
+</body>
+</html>
